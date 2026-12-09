@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hijab Gallery | Elegance in Modesty</title>
+  <meta name="description" content="Hijab Gallery: শালীনতায় সৌন্দর্য। পছন্দের হিজাব অর্ডার করুন WhatsApp-এ।">
+  <meta property="og:title" content="Hijab Gallery">
+  <meta property="og:description" content="Elegance in Modesty">
+  <meta property="og:image" content="https://shazzad-007.github.io/hijab-gallery/assets/olive-hijab-wide.jpg">
+  <link rel="icon" href="assets/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=Hind+Siliguri:wght@400;500;600&family=Noto+Serif+Bengali:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="#home"><img src="assets/logo.png" alt="" width="48" height="46"><span>Hijab Gallery</span></a>
+    <nav>
+      <a href="#collection">কালেকশন</a>
+      <a href="#order">অর্ডার</a>
+      <a data-facebook target="_blank" rel="noopener">Facebook</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <canvas id="cloth" aria-hidden="true"></canvas>
+      <div class="hero-text">
+        <div class="coin" aria-hidden="true"><img src="assets/logo.png" alt=""></div>
+        <h1>শালীনতায় সৌন্দর্য</h1>
+        <p class="tagline" lang="en">Elegance in Modesty</p>
+        <p>নরম ভাঁজ, শান্ত রঙ। প্রতিদিনের জন্য আরামদায়ক হিজাব।</p>
+        <div class="actions">
+          <a class="btn" href="#order">অর্ডার করুন</a>
+          <a class="btn ghost" href="#collection">ছবি দেখুন</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="collection" id="collection">
+      <figure class="tilt">
+        <img src="assets/olive-hijab.jpg" alt="কাঠের স্ট্যান্ডে ঝোলানো অলিভ গ্রিন হিজাব" width="580" height="756">
+      </figure>
+      <div class="info">
+        <h2>অলিভ গ্রিন ক্রিঙ্কল হিজাব</h2>
+        <p>অলিভ থেকে গাঢ় সবুজে মিশে যাওয়া শেড আর ক্রিঙ্কল টেক্সচার। সহজে ভাঁজ বসে, দেখতে পরিপাটি।</p>
+        <p class="price" id="price"></p>
+        <a class="btn" href="#order">এটি অর্ডার করুন</a>
+        <figure class="tilt detail">
+          <img src="assets/olive-hijab-detail.jpg" alt="হিজাবের কাপড়ের টেক্সচার কাছ থেকে" loading="lazy" width="700" height="700">
+          <figcaption>কাপড়ের টেক্সচার</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="order" id="order">
+      <div>
+        <h2>অর্ডার করবেন যেভাবে</h2>
+        <ol>
+          <li>ফর্মে আপনার নাম, ঠিকানা ও পরিমাণ লিখুন।</li>
+          <li>বাটনে চাপ দিলে WhatsApp-এ মেসেজ তৈরি হবে। সেটি পাঠিয়ে দিন।</li>
+          <li>আমরা দাম, ডেলিভারি চার্জ ও পেমেন্ট নিশ্চিত করে জানাব।</li>
+        </ol>
+      </div>
+      <form id="orderForm">
+        <label>আপনার নাম<input name="name" required autocomplete="name"></label>
+        <label>মোবাইল নম্বর<input name="phone" type="tel" required autocomplete="tel" placeholder="01XXXXXXXXX"></label>
+        <label>ডেলিভারি ঠিকানা<textarea name="address" rows="3" required></textarea></label>
+        <label>পরিমাণ<input name="qty" type="number" min="1" value="1" required></label>
+        <button class="btn" type="submit">WhatsApp-এ অর্ডার পাঠান</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <img src="assets/logo.png" alt="Hijab Gallery" width="110" height="106" loading="lazy">
+    <p><a data-facebook target="_blank" rel="noopener">Facebook পেজ</a></p>
+    <p><a data-whatsapp target="_blank" rel="noopener">WhatsApp-এ মেসেজ দিন</a></p>
+    <p>© 2026 Hijab Gallery</p>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/three.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
